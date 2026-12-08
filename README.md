@@ -186,3 +186,8 @@ This project uses other software that has its own license:
 - Ollama (MIT) runs the model on your computer.
 - PuTTY plink (MIT-style license) is used for SSH on Windows.
 - The Python packages installed by `scripts/setup.ps1` (requests, pandas, numpy, matplotlib, playwright, rich, langchain-ollama, langchain-community) each have their own licenses.
+
+
+## Acknowledgments
+**Faculty Advisor:** Dr. Valerio Formicola
+**Department:**  Cal Poly Pomona ECE department
