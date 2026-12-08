@@ -189,5 +189,6 @@ This project uses other software that has its own license:
 
 
 ## Acknowledgments
-**Faculty Advisor:** Dr. Valerio Formicola
-**Department:**  Cal Poly Pomona ECE department
+**Faculty Advisor:** Dr. Valerio Formicola - For his guidance and feedback during the process of this project.
+
+**Department:**  Cal Poly Pomona ECE department - This project was developed as part of a Bachelor of Science (BSc) curriculum.
